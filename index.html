@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explora Colombia | Guía de Turismo Informativa</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/iniciostyle.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark ec-navbar fixed-top" id="navbarPrincipal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-airplane-fill me-2"></i>Explora Colombia
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">
+              <i class="bi bi-house-door me-1"></i>Inicio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pagina.html">
+              <i class="bi bi-map me-1"></i>Guía del viajero
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section id="seccionCarousel">
+    <div id="carouselColombia" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselColombia" data-bs-slide-to="0" class="active"
+          aria-label="Cartagena"></button>
+        <button type="button" data-bs-target="#carouselColombia" data-bs-slide-to="1" aria-label="Medellín"></button>
+        <button type="button" data-bs-target="#carouselColombia" data-bs-slide-to="2"
+          aria-label="Eje Cafetero"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagenes/cartagena-reloj.jpg" class="d-block w-100 ec-carousel-img"
+            alt="Torre del Reloj — Cartagena de Indias, Colombia" />
+          <div class="carousel-caption ec-caption">
+            <span class="ec-badge-destino">Patrimonio UNESCO · Caribe</span>
+            <h2 class="fw-bold mt-2">Cartagena de Indias</h2>
+            <p>Ciudad amurallada del siglo XVI. Sus calles coloniales, el Castillo de San Felipe y las islas del Rosario
+              la convierten en uno de los destinos más fascinantes de América.</p>
+            <a href="#destinos" class="btn ec-btn-dorado mt-2">
+              <i class="bi bi-compass me-1"></i>Ver destinos
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/medellin.jpg" class="d-block w-100 ec-carousel-img"
+            alt="Panorámica de Medellín, Ciudad de la Eterna Primavera" />
+          <div class="carousel-caption ec-caption">
+            <span class="ec-badge-destino">Ciudad de la Eterna Primavera · Antioquia</span>
+            <h2 class="fw-bold mt-2">Medellín</h2>
+            <p>La ciudad más innovadora del mundo en 2013. Hoy referente de transformación urbana, cultura, flores y el
+              corazón cálido de la región paisa.</p>
+            <a href="#destinos" class="btn ec-btn-dorado mt-2">
+              <i class="bi bi-compass me-1"></i>Explorar
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/cocora.jpg" class="d-block w-100 ec-carousel-img"
+            alt="Valle del Cocora con palmas de cera — Eje Cafetero, Colombia" />
+          <div class="carousel-caption ec-caption">
+            <span class="ec-badge-destino">Patrimonio UNESCO · Quindío</span>
+            <h2 class="fw-bold mt-2">Valle del Cocora</h2>
+            <p>Hogar de la palma de cera del Quindío, árbol nacional de Colombia. El Eje Cafetero es paisaje cultural de
+              la Humanidad y cuna del mejor café del mundo.</p>
+            <a href="pagina.html" class="btn ec-btn-dorado mt-2">
+              <i class="bi bi-compass me-1"></i>Guía del viajero
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselColombia" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselColombia" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span><span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </section>
+  <section id="sobreColombia" class="ec-seccion">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <h2 class="ec-titulo-seccion">¿Por qué visitar Colombia?</h2>
+          <div class="ec-linea-deco mx-auto"></div>
+          <p class="ec-subtexto mt-3">
+            Un país de contrastes extraordinarios que combina historia, naturaleza, cultura y una hospitalidad sin
+            igual.
+          </p>
+        </div>
+      </div>
+
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-md-6">
+          <div class="ec-img-frame">
+            <img src="imagenes/naturaleza-colombia.jpg" class="img-fluid rounded-4 shadow-lg ec-img-hover"
+              alt="Cerros de Mavecure — Guainía, Colombia (Foto: Wikimedia Commons)" />
+            <div class="ec-img-badge">
+              <i class="bi bi-geo-alt-fill"></i> Cerros de Mavecure, Guainía
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <h3 class="ec-subtitulo">El segundo país más biodiverso del planeta</h3>
+          <p class="ec-parrafo">
+            Colombia es el único país en América del Sur bañado por el <strong>Océano Atlántico</strong>
+            y el <strong>Océano Pacífico</strong> al mismo tiempo. Esta posición privilegiada le otorga una
+            diversidad geográfica y biológica extraordinaria: selvas amazónicas, playas caribeñas, nevados
+            andinos, desiertos, sabanas y archipiélagos.
+          </p>
+          <p class="ec-parrafo">
+            Con más de <strong>1.900 especies de aves</strong> registradas — más que cualquier otro país —,
+            Colombia es el paraíso del avistamiento de fauna. Su territorio alberga el
+            <strong>10% de la biodiversidad mundial</strong> en apenas el 0,7% de la superficie terrestre.
+          </p>
+          <div class="ec-datos-grid mt-4">
+            <div class="ec-dato-item">
+              <i class="bi bi-water ec-color-dorado"></i>
+              <div><strong>2 océanos</strong><small>Atlántico y Pacífico</small></div>
+            </div>
+            <div class="ec-dato-item">
+              <i class="bi bi-feather ec-color-dorado"></i>
+              <div><strong>1.900+ especies de aves</strong><small>Las más del mundo</small></div>
+            </div>
+            <div class="ec-dato-item">
+              <i class="bi bi-award ec-color-dorado"></i>
+              <div><strong>9 Patrimonios UNESCO</strong><small>Cultura y naturaleza</small></div>
+            </div>
+            <div class="ec-dato-item">
+              <i class="bi bi-tree ec-color-dorado"></i>
+              <div><strong>59 parques naturales</strong><small>Sistema nacional</small></div>
+            </div>
+            <div class="ec-dato-item">
+              <i class="bi bi-cup-hot ec-color-dorado"></i>
+              <div><strong>Mejor café del mundo</strong><small>Paisaje cafetero UNESCO</small></div>
+            </div>
+            <div class="ec-dato-item">
+              <i class="bi bi-thermometer-sun ec-color-dorado"></i>
+              <div><strong>Clima variado</strong><small>Tropical, templado y frío</small></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="destinos" class="ec-seccion ec-fondo-alterno">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <h2 class="ec-titulo-seccion">Destinos imperdibles de Colombia</h2>
+          <div class="ec-linea-deco mx-auto"></div>
+          <p class="ec-subtexto mt-3">
+            Seis lugares que representan la diversidad cultural, histórica y natural del país.
+          </p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/cartagena.jpg" class="card-img-top"
+                alt="Catedral de Cartagena de Indias — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Bolívar — Caribe</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">Cartagena de Indias</h5>
+              <p class="ec-tarjeta-texto">
+                Fundada en 1533, Cartagena es una de las ciudades coloniales mejor conservadas de América.
+                Sus murallas del siglo XVI, el Castillo de San Felipe de Barajas y el barrio Getsemaní son
+                declarados Patrimonio de la Humanidad por la UNESCO desde 1984.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Ciudad amurallada del siglo XVI</li>
+                <li><i class="bi bi-dot"></i> Islas del Rosario y Barú</li>
+                <li><i class="bi bi-dot"></i> Centro Histórico Patrimonio UNESCO</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/medellin.jpg" class="card-img-top"
+                alt="Panorámica de Medellín, Antioquia — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Antioquia — Andes</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">Medellín</h5>
+              <p class="ec-tarjeta-texto">
+                Conocida como la "Ciudad de la Eterna Primavera" por su clima perfecto de 22°C todo el año.
+                Elegida la ciudad más innovadora del mundo en 2013, sorprende con su sistema de metro cable,
+                el Parque Explora, el Jardín Botánico y la vibrante Feria de las Flores cada agosto.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Feria de las Flores (agosto)</li>
+                <li><i class="bi bi-dot"></i> Metro Cable y Parque Arví</li>
+                <li><i class="bi bi-dot"></i> Pueblito Paisa y Plaza Botero</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/bogota-monserrate.jpg" class="card-img-top"
+                alt="Cerro de Monserrate — Bogotá, Colombia — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Cundinamarca — 2.600 m</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">Bogotá</h5>
+              <p class="ec-tarjeta-texto">
+                La capital de Colombia a 2.600 metros sobre el nivel del mar. Hogar del Museo del Oro
+                (el más importante del mundo en orfebrería precolombina), La Candelaria, la ciclovía
+                dominical y una escena gastronómica y artística reconocida internacionalmente.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Museo del Oro Precolombino</li>
+                <li><i class="bi bi-dot"></i> Cerro de Monserrate</li>
+                <li><i class="bi bi-dot"></i> Ciclovía los domingos</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/sanandres.jpg" class="card-img-top"
+                alt="Panorámica de San Andrés Isla — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Archipiélago — Caribe</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">San Andrés y Providencia</h5>
+              <p class="ec-tarjeta-texto">
+                El archipiélago colombiano en el mar Caribe, a 775 km del continente. Famoso por el
+                "Mar de los Siete Colores" de Providencia, sus aguas turquesas, arrecifes de coral y
+                la cultura raizal de tradición anglocaribeña. Providencia es Reserva de Biósfera UNESCO.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Mar de los Siete Colores</li>
+                <li><i class="bi bi-dot"></i> Buceo y snorkel en arrecifes</li>
+                <li><i class="bi bi-dot"></i> Reserva de Biósfera UNESCO</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/cocora.jpg" class="card-img-top"
+                alt="Valle del Cocora, palmas de cera — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Quindío · Risaralda</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">Eje Cafetero</h5>
+              <p class="ec-tarjeta-texto">
+                El Paisaje Cultural Cafetero es Patrimonio de la Humanidad desde 2011. El Valle del Cocora,
+                en Salento (Quindío), es el hogar de las palmas de cera del Quindío, el árbol nacional
+                que puede superar los 60 metros de altura, el más alto del mundo de su especie.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Palma de cera — árbol nacional</li>
+                <li><i class="bi bi-dot"></i> Fincas cafeteras tradicionales</li>
+                <li><i class="bi bi-dot"></i> Pueblos coloniales: Salento, Filandia</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="ec-tarjeta-destino h-100">
+            <div class="ec-tarjeta-img-wrap">
+              <img src="imagenes/villa-de-leyva.jpg" class="card-img-top"
+                alt="Semidesierto de Villa de Leyva, Boyacá — Foto: Wikimedia Commons" />
+              <div class="ec-tarjeta-overlay">
+                <span><i class="bi bi-geo-alt-fill"></i> Boyacá — Andes</span>
+              </div>
+            </div>
+            <div class="card-body px-4 py-3">
+              <h5 class="ec-tarjeta-titulo">Villa de Leyva</h5>
+              <p class="ec-tarjeta-texto">
+                Declarada Monumento Nacional de Colombia en 1954, Villa de Leyva conserva intacta su
+                arquitectura colonial del siglo XVI. Su plaza principal es la más grande del país.
+                Rodeada de un paisaje semidesértico único, alberga fósiles de dinosaurios del Jurásico.
+              </p>
+              <ul class="ec-lista-mini">
+                <li><i class="bi bi-dot"></i> Plaza mayor más grande del país</li>
+                <li><i class="bi bi-dot"></i> Yacimientos de fósiles jurásicos</li>
+                <li><i class="bi bi-dot"></i> Monumento Nacional desde 1954</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="galeria" class="ec-seccion-galeria">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-12 text-center">
+          <h2 class="ec-titulo-seccion ec-titulo-blanco">Colombia a través del lente</h2>
+          <div class="ec-linea-deco mx-auto ec-linea-dorada"></div>
+          <p class="ec-subtexto ec-subtexto-claro mt-3">
+            Imágenes reales de los rincones más hermosos del país.
+            <small>(Fotos: Wikimedia Commons — licencia Creative Commons)</small>
+          </p>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4">
+          <img src="imagenes/cartagena.jpg" class="img-fluid rounded-3 ec-galeria-img" alt="Cartagena de Indias" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/sanandres.jpg" class="img-fluid rounded-3 ec-galeria-img" alt="San Andrés Isla" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/bogota.jpg" class="img-fluid rounded-3 ec-galeria-img" alt="Bogotá, capital de Colombia" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/tayrona.jpg" class="img-fluid rounded-3 ec-galeria-img" alt="Parque Natural Tayrona" />
+        </div>
+        <div class="col-12 col-md-4">
+          <img src="imagenes/img1.jpg" class="img-fluid rounded-3 ec-galeria-img w-100"
+            alt="Colombia — imagen del proyecto" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/naturaleza-colombia.jpg" class="img-fluid rounded-3 ec-galeria-img"
+            alt="Cerros de Mavecure, Guainía" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/carnaval-barranquilla.jpg" class="img-fluid rounded-3 ec-galeria-img"
+            alt="Carnaval de Barranquilla" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/cali.jpg" class="img-fluid rounded-3 ec-galeria-img" alt="Vista occidental de Cali" />
+        </div>
+        <div class="col-6 col-md-4">
+          <img src="imagenes/img2.jpg" class="img-fluid rounded-3 ec-galeria-img"
+            alt="Colombia — imagen del proyecto" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="infoViaje" class="ec-seccion">
+    <div class="container">
+
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+          <h2 class="ec-titulo-seccion">Información útil para tu viaje</h2>
+          <div class="ec-linea-deco mx-auto"></div>
+          <p class="ec-subtexto mt-3">
+            Todo lo que debes saber antes de visitar Colombia por primera vez.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-7">
+          <div class="ec-formulario-contenedor">
+            <h4 class="ec-subtitulo-sm mb-4">
+              <i class="bi bi-question-circle-fill ec-color-dorado me-2"></i>¿Tienes preguntas sobre Colombia?
+            </h4>
+            <p class="ec-parrafo" style="font-size:0.93rem; color:#666;">
+              Déjanos tu consulta y un colaborador de nuestra comunidad te responderá con información
+              actualizada y consejos de primera mano.
+            </p>
+            <form novalidate>
+              <div class="row mb-3">
+                <div class="col-md-6">
+                  <label for="inputNombre" class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="inputNombre" placeholder="Ej. Laura Ramírez" />
+                </div>
+                <div class="col-md-6">
+                  <label for="inputCorreo" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="inputCorreo" placeholder="tu@correo.com" />
+                </div>
+              </div>
+              <div class="row mb-3">
+                <div class="col-md-6">
+                  <label for="selectDestino" class="form-label">Destino que te interesa</label>
+                  <select class="form-select" id="selectDestino">
+                    <option selected disabled value="">Selecciona...</option>
+                    <option>Cartagena de Indias</option>
+                    <option>Medellín y Antioquia</option>
+                    <option>Bogotá</option>
+                    <option>San Andrés y Providencia</option>
+                    <option>Eje Cafetero</option>
+                    <option>Amazonas</option>
+                    <option>Parque Tayrona</option>
+                    <option>Villa de Leyva</option>
+                    <option>Cali</option>
+                    <option>Todo Colombia</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="selectTipoViaje" class="form-label">Tipo de viaje</label>
+                  <select class="form-select" id="selectTipoViaje">
+                    <option selected disabled value="">¿Qué buscas?</option>
+                    <option>Naturaleza y ecoturismo</option>
+                    <option>Historia y cultura</option>
+                    <option>Playas y descanso</option>
+                    <option>Aventura y deportes</option>
+                    <option>Gastronomía</option>
+                    <option>Todo lo anterior</option>
+                  </select>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="textPregunta" class="form-label">Tu pregunta o comentario</label>
+                <textarea class="form-control" id="textPregunta" rows="4"
+                  placeholder="Ej. ¿Qué época del año es mejor para visitar el Parque Tayrona? ¿Se necesita visa?"></textarea>
+              </div>
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="checkNoticias" />
+                <label class="form-check-label" for="checkNoticias">
+                  Quiero recibir novedades y guías gratuitas sobre turismo en Colombia
+                </label>
+              </div>
+              <button type="submit" class="btn ec-btn-primario w-100">
+                Enviar consulta <i class="bi bi-send ms-1"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-5">
+          <div class="ec-info-lateral">
+
+            <h4 class="ec-subtitulo-sm mb-3">
+              <i class="bi bi-lightbulb-fill ec-color-dorado me-2"></i>Antes de viajar — Esenciales
+            </h4>
+            <ul class="ec-lista-consejos">
+              <li>
+                <i class="bi bi-passport ec-color-verde"></i>
+                <div><strong>Documentos:</strong> los ciudadanos de la mayoría de países latinoamericanos y europeos no
+                  necesitan visa para ingresar a Colombia.</div>
+              </li>
+              <li>
+                <i class="bi bi-thermometer-sun ec-color-verde"></i>
+                <div><strong>Clima:</strong> Colombia no tiene estaciones; planifica según las temporadas de lluvias
+                  regionales (abril-mayo y oct-nov).</div>
+              </li>
+              <li>
+                <i class="bi bi-currency-dollar ec-color-verde"></i>
+                <div><strong>Moneda:</strong> Peso colombiano (COP). En zonas turísticas se aceptan tarjetas, pero lleva
+                  efectivo para municipios pequeños.</div>
+              </li>
+              <li>
+                <i class="bi bi-hospital ec-color-verde"></i>
+                <div><strong>Vacunas:</strong> la fiebre amarilla es obligatoria para ingresar a regiones de selva
+                  (Amazonia, Chocó, Orinoquía).</div>
+              </li>
+              <li>
+                <i class="bi bi-wifi ec-color-verde"></i>
+                <div><strong>Conectividad:</strong> excelente cobertura 4G en ciudades. Claro, Movistar y Tigo ofrecen
+                  SIM turísticas desde el aeropuerto.</div>
+              </li>
+              <li>
+                <i class="bi bi-translate ec-color-verde"></i>
+                <div><strong>Idioma:</strong> Español. En San Andrés también se habla inglés criollo (creole). Muy poca
+                  presencia del inglés en zonas rurales.</div>
+              </li>
+            </ul>
+            <hr class="ec-hr mt-4" />
+            <h5 class="ec-subtitulo-sm mt-3 mb-2">
+              <i class="bi bi-play-circle-fill ec-color-dorado me-2"></i>Colombia — Documental turístico
+            </h5>
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/afoz66PN1ek?si=D61sqJklRnIaV3Uv"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <small class="text-muted">Un recorrido visual por los lugares más increíbles de Colombia</small>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="ec-footer">
+    <div class="container">
+      <div class="row g-4 py-4">
+        <div class="col-12 col-md-4">
+          <h5 class="ec-footer-titulo"><i class="bi bi-person-badge me-2"></i>Sobre el creador</h5>
+          <p class="ec-footer-texto">
+            Proyecto desarrollado por <strong>Carlos Estudiante</strong>, participante del
+            Diplomado en Programación Web — Unidad 1.
+          </p>
+          <p class="ec-footer-texto">
+            <i class="bi bi-building me-1"></i> Universidad Iberoamericana<br />
+            <i class="bi bi-calendar3 me-1"></i> Generación 2024 – 2025<br />
+            <i class="bi bi-tag me-1"></i> Matrícula: DPW-2024-001
+          </p>
+        </div>
+        <div class="col-12 col-md-4 text-center">
+          <h5 class="ec-footer-titulo"><i class="bi bi-share me-2"></i>Síguenos</h5>
+          <p class="ec-footer-texto">Únete a la comunidad de viajeros</p>
+          <div class="ec-redes-sociales">
+            <a href="#" class="ec-red-social" aria-label="Facebook ficticio"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="ec-red-social" aria-label="Instagram ficticio"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="ec-red-social" aria-label="YouTube ficticio"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="ec-red-social" aria-label="TikTok ficticio"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="ec-red-social" aria-label="Pinterest ficticio"><i class="bi bi-pinterest"></i></a>
+          </div>
+          <p class="ec-footer-texto-sm mt-3">* Cuentas ficticias — proyecto académico DPW-2024.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h5 class="ec-footer-titulo"><i class="bi bi-link-45deg me-2"></i>Navegación</h5>
+          <ul class="ec-footer-links">
+            <li><a href="#sobreColombia"><i class="bi bi-chevron-right"></i> ¿Por qué visitar Colombia?</a></li>
+            <li><a href="#destinos"><i class="bi bi-chevron-right"></i> Destinos</a></li>
+            <li><a href="#galeria"><i class="bi bi-chevron-right"></i> Galería fotográfica</a></li>
+            <li><a href="#infoViaje"><i class="bi bi-chevron-right"></i> Información de viaje</a></li>
+            <li><a href="pagina.html"><i class="bi bi-chevron-right"></i> Guía del viajero</a></li>
+            <li><a href="#"><i class="bi bi-chevron-right"></i> Aviso de privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="ec-footer-hr" />
+      <div class="text-center ec-footer-copy pb-3">
+        <p class="mb-0">
+          &copy; 2024 <strong>Explora Colombia</strong> — Proyecto académico | Diplomado en Programación Web
+          | Imágenes: Wikimedia Commons (CC) | Todos los derechos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      const nav = document.getElementById('navbarPrincipal');
+      nav.classList.toggle('ec-navbar-scrolled', window.scrollY > 60);
+    });
+  </script>
+
+</body>
+
+</html>

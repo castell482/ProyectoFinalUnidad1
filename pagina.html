@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explora Colombia | Guía del Viajero</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts: Playfair Display y Lato -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <!-- Estilos personalizados de la guía del viajero -->
+  <link rel="stylesheet" href="css/paginastyle.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark pg-navbar fixed-top" id="navbarGuia">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-airplane-fill me-2"></i>Explora Colombia
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGuia"
+        aria-controls="menuGuia" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuGuia">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              <i class="bi bi-house-door me-1"></i>Inicio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="pagina.html">
+              <i class="bi bi-map me-1"></i>Guía del viajero
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="pg-hero">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-12 col-md-9">
+          <span class="pg-hero-badge">Guía del Viajero</span>
+          <h1 class="pg-hero-titulo mt-3">Descubre la cultura, la gastronomía y la naturaleza de Colombia</h1>
+          <p class="pg-hero-subtexto">
+            Una guía informativa completa con todo lo que debes conocer antes y durante tu visita
+            a uno de los países más biodiversos y culturalmente ricos del planeta.
+          </p>
+          <a href="#cultura" class="btn pg-btn-primario me-2">
+            <i class="bi bi-palette me-1"></i>Cultura y fiestas
+          </a>
+          <a href="#naturaleza" class="btn pg-btn-outline">
+            <i class="bi bi-tree me-1"></i>Naturaleza
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section id="cultura" class="pg-seccion bg-white">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="pg-seccion-badge">Identidad y tradición</span>
+        <h2 class="pg-seccion-titulo mt-2">Cultura y festividades colombianas</h2>
+        <p class="pg-seccion-subtexto col-md-7 mx-auto">
+          Colombia es un país de celebraciones. Sus fiestas y festivales mezclan raíces indígenas,
+          africanas y españolas, creando expresiones culturales únicas en el mundo.
+        </p>
+      </div>
+
+      <div class="row align-items-center g-5 mb-5">
+        <div class="col-12 col-lg-6">
+          <figure class="pg-figura-destacada">
+            <img src="imagenes/carnaval-barranquilla.jpg" class="img-fluid rounded-4 shadow"
+              alt="Danzantes con trajes tradicionales en el Carnaval de Barranquilla, Colombia" />
+            <figcaption class="pg-foto-pie">
+              Carnaval de Barranquilla — Patrimonio Cultural Inmaterial de la Humanidad (UNESCO)
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-6">
+          <h3 class="pg-subtitulo-seccion">El Carnaval de Barranquilla</h3>
+          <p>
+            Declarado Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2003,
+            el Carnaval de Barranquilla es la segunda celebración de carnaval más grande del mundo,
+            solo superada por el de Río de Janeiro.
+          </p>
+          <p>
+            Se celebra cada año antes del Miércoles de Ceniza —generalmente en febrero o marzo—
+            durante cuatro días de desfiles, música, danza y coloridos disfraces. La cumbia,
+            el mapalé, el congo y la puya son los ritmos que marcan sus compases.
+          </p>
+          <ul class="pg-lista-info">
+            <li><i class="bi bi-calendar3 me-2"></i><strong>Cuándo:</strong> Febrero–marzo (4 días antes del Miércoles
+              de Ceniza)</li>
+            <li><i class="bi bi-geo-alt me-2"></i><strong>Dónde:</strong> Barranquilla, departamento del Atlántico</li>
+            <li><i class="bi bi-award me-2"></i><strong>Reconocimiento:</strong> Patrimonio Cultural Inmaterial — UNESCO
+              (2003)</li>
+            <li><i class="bi bi-people me-2"></i><strong>Asistentes:</strong> Más de 2 millones de personas cada edición
+            </li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="pg-subtitulo-seccion text-center mb-4">Otras fiestas imprescindibles</h3>
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <article class="pg-card-fiesta h-100">
+            <div class="pg-card-fiesta-icono">
+              <i class="bi bi-music-note-beamed"></i>
+            </div>
+            <div class="pg-card-fiesta-cuerpo">
+              <span class="pg-badge pg-badge-cultura">Folclor</span>
+              <h4 class="pg-card-fiesta-titulo">Festival de Música del Pacífico Petronio Álvarez</h4>
+              <p>El festival folclórico más importante de la música afrocolombiana, celebrado en Cali cada agosto. Reúne
+                grupos de marimba, chirimía y otros ritmos del litoral Pacífico.</p>
+              <p class="pg-card-fiesta-dato"><i class="bi bi-geo-alt-fill me-1"></i>Cali, Valle del Cauca</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <article class="pg-card-fiesta h-100">
+            <div class="pg-card-fiesta-icono">
+              <i class="bi bi-flower2"></i>
+            </div>
+            <div class="pg-card-fiesta-cuerpo">
+              <span class="pg-badge pg-badge-aventura">Tradición</span>
+              <h4 class="pg-card-fiesta-titulo">Feria de las Flores de Medellín</h4>
+              <p>Celebrada cada agosto, esta feria de 10 días rinde homenaje a los silleteros del Oriente Antioqueño. El
+                desfile de silleteros por la Avenida El Poblado es su evento más emblemático.</p>
+              <p class="pg-card-fiesta-dato"><i class="bi bi-geo-alt-fill me-1"></i>Medellín, Antioquia</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <article class="pg-card-fiesta h-100">
+            <div class="pg-card-fiesta-icono">
+              <i class="bi bi-camera-reels"></i>
+            </div>
+            <div class="pg-card-fiesta-cuerpo">
+              <span class="pg-badge pg-badge-gastronomia">Cine</span>
+              <h4 class="pg-card-fiesta-titulo">Festival Internacional de Cine de Cartagena</h4>
+              <p>El festival de cine más antiguo de América Latina, fundado en 1960. Se realiza en marzo y proyecta
+                obras de cineastas latinoamericanos e internacionales en las plazas y teatros de la ciudad amurallada.
+              </p>
+              <p class="pg-card-fiesta-dato"><i class="bi bi-geo-alt-fill me-1"></i>Cartagena, Bolívar</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <article class="pg-card-fiesta h-100">
+            <div class="pg-card-fiesta-icono">
+              <i class="bi bi-cup-hot"></i>
+            </div>
+            <div class="pg-card-fiesta-cuerpo">
+              <span class="pg-badge pg-badge-ecoturismo">Café</span>
+              <h4 class="pg-card-fiesta-titulo">Festival del Café del Quindío</h4>
+              <p>Realizado en Armenia cada enero, celebra la identidad cafetera del Eje Cafetero con desfiles de
+                comparsas, concursos de recolección de café y exposiciones sobre la cultura del café de Colombia.</p>
+              <p class="pg-card-fiesta-dato"><i class="bi bi-geo-alt-fill me-1"></i>Armenia, Quindío</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="gastronomia" class="pg-seccion pg-seccion-gris">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="pg-seccion-badge">Sabores de Colombia</span>
+        <h2 class="pg-seccion-titulo mt-2">Gastronomía colombiana</h2>
+        <p class="pg-seccion-subtexto col-md-7 mx-auto">
+          La cocina colombiana es tan diversa como su geografía. Cada región tiene sus propios
+          sabores, ingredientes y preparaciones que reflejan su historia y sus recursos naturales.
+        </p>
+      </div>
+      <div class="row g-4 mb-5">
+        <div class="col-12 col-md-6">
+          <figure class="pg-figura-gastronomia">
+            <img src="imagenes/ajiaco.jpg" class="img-fluid rounded-4 shadow"
+              alt="Ajiaco bogotano servido en plato de barro con crema y alcaparras" />
+            <figcaption class="pg-foto-pie">
+              <strong>Ajiaco bogotano</strong> — Sopa tradicional de la sabana cundiboyacense
+              hecha con tres tipos de papa, pollo, maíz y guascas.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-md-6">
+          <figure class="pg-figura-gastronomia">
+            <img src="imagenes/arepa.jpg" class="img-fluid rounded-4 shadow"
+              alt="Arepa colombiana de maíz sobre tabla de madera" />
+            <figcaption class="pg-foto-pie">
+              <strong>La arepa</strong> — Pan de maíz símbolo de la cultura colombiana,
+              presente en todas las regiones del país en cientos de variedades.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <h3 class="pg-subtitulo-seccion text-center mb-4">Platos típicos por región</h3>
+      <div class="table-responsive rounded-4 shadow-sm">
+        <table class="table table-hover pg-tabla-gastronomia mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Plato</th>
+              <th scope="col">Región</th>
+              <th scope="col">Ingredientes principales</th>
+              <th scope="col">Dato curioso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-semibold">Ajiaco bogotano</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-andina">Andina</span></td>
+              <td>Papa criolla, papa pastusa, papa sabanera, pollo, maíz, guascas</td>
+              <td>Se sirve con crema de leche y alcaparras. Las guascas son una hierba que solo crece en el altiplano.
+              </td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Bandeja Paisa</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-andina">Andina</span></td>
+              <td>Fríjoles, chicharrón, carne molida, chorizo, morcilla, arroz, huevo, aguacate, arepa</td>
+              <td>Considerada el plato más representativo de Antioquia y el Eje Cafetero; su nombre hace referencia a la
+                región paisa.</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Cazuela de mariscos</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-caribe">Caribe</span></td>
+              <td>Camarones, calamares, mejillones, leche de coco, ají, cilantro</td>
+              <td>Plato emblema de Cartagena y la Costa Atlántica; la leche de coco le da su sabor tropical
+                característico.</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Sancocho de pescado</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-pacifico">Pacífico</span></td>
+              <td>Pescado fresco del Pacífico, yuca, plátano verde, chillangua, cilantro cimarrón</td>
+              <td>El chillangua (cilantro de hoja ancha) es el ingrediente diferencial que identifica la cocina del
+                Pacífico colombiano.</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Mamona llanera</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-llanos">Llanos</span></td>
+              <td>Ternero llanero asado al palo, sal, yuca</td>
+              <td>Plato festivo de los Llanos Orientales cocinado lentamente sobre brasas; se prepara en las
+                festividades y rodeos.</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Juane amazónico</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-amazonia">Amazonía</span></td>
+              <td>Arroz, pollo o pescado, huevo, especias amazónicas, hoja de bijao</td>
+              <td>Se cocina envuelto en hojas de bijao, que le dan su aroma y sabor únicos. Es tradicional en las
+                comunidades indígenas del Amazonas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section id="naturaleza" class="pg-seccion bg-white">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="pg-seccion-badge">Biodiversidad</span>
+        <h2 class="pg-seccion-titulo mt-2">Naturaleza y parques nacionales</h2>
+        <p class="pg-seccion-subtexto col-md-7 mx-auto">
+          Colombia es el segundo país más biodiverso del mundo. Alberga el 10 % de todas las
+          especies del planeta en solo el 0,77 % de la superficie terrestre.
+        </p>
+      </div>
+      <div class="row g-4 mb-5 align-items-center">
+        <div class="col-12 col-lg-5">
+          <figure class="pg-figura-cover">
+            <img src="imagenes/amazonia-leticia.jpg"
+              alt="Victoria regia, flor gigante de la Amazonía colombiana en Leticia" />
+            <figcaption>Victoria regia en Leticia, Amazonas — la flor acuática más grande del mundo</figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-7">
+          <h3 class="pg-subtitulo-seccion">La Amazonía colombiana</h3>
+          <p>
+            El sur de Colombia alberga una porción significativa de la cuenca del Amazonas,
+            la mayor selva tropical del mundo. Leticia, la capital del departamento del Amazonas,
+            es la puerta de entrada a este ecosistema único donde conviven más de
+            <strong>3.000 especies de plantas</strong>, <strong>1.300 especies de aves</strong>
+            y comunidades indígenas que preservan sus saberes milenarios.
+          </p>
+          <p>
+            El Parque Nacional Natural Amacayacu, dentro del trapecio amazónico,
+            protege 293.500 hectáreas de selva virgen y permite observar delfines rosados,
+            manatíes, anacondas y caimanes en su hábitat natural.
+          </p>
+          <div class="row g-3 mt-2">
+            <div class="col-6">
+              <div class="pg-dato-mini">
+                <span class="pg-dato-mini-numero">6</span>
+                <span class="pg-dato-mini-texto">millones de hectáreas de Amazonía colombiana</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="pg-dato-mini">
+                <span class="pg-dato-mini-numero">350+</span>
+                <span class="pg-dato-mini-texto">comunidades indígenas en la región amazónica</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 mb-5 align-items-center flex-lg-row-reverse">
+        <div class="col-12 col-lg-5">
+          <figure class="pg-figura-cover">
+            <img src="imagenes/tayrona.jpg"
+              alt="Bahía de Cabo San Juan en el Parque Nacional Natural Tayrona, Colombia" />
+            <figcaption>Cabo San Juan del Guía — P.N.N. Tayrona, Santa Marta</figcaption>
+          </figure>
+        </div>
+        <div class="col-12 col-lg-7">
+          <h3 class="pg-subtitulo-seccion">Parque Nacional Natural Tayrona</h3>
+          <p>
+            Ubicado en las estribaciones de la Sierra Nevada de Santa Marta —la montaña costera más
+            alta del mundo—, el Parque Tayrona es uno de los destinos naturales más visitados
+            de Colombia. Su particularidad es la coexistencia de <strong>selva tropical densa</strong>
+            con <strong>playas de arena blanca</strong> bañadas por el mar Caribe.
+          </p>
+          <p>
+            El parque protege vestigios arqueológicos de la cultura Tayrona, manglares, arrecifes
+            de coral y más de 300 especies de aves. Para ingresar se requiere reservar cupo
+            con anticipación a través del Sistema Nacional de Áreas Protegidas (SINAP).
+          </p>
+          <ul class="pg-lista-info">
+            <li><i class="bi bi-geo-alt me-2"></i><strong>Ubicación:</strong> Santa Marta, Magdalena</li>
+            <li><i class="bi bi-tree me-2"></i><strong>Superficie:</strong> 15.000 hectáreas terrestres + 3.000 marinas
+            </li>
+            <li><i class="bi bi-feather me-2"></i><strong>Aves:</strong> Más de 300 especies registradas</li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="pg-subtitulo-seccion text-center mb-4">Parques nacionales destacados</h3>
+      <div class="table-responsive rounded-4 shadow-sm">
+        <table class="table table-hover pg-tabla-gastronomia mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Parque Nacional</th>
+              <th scope="col">Región</th>
+              <th scope="col">Ecosistema</th>
+              <th scope="col">Especies destacadas</th>
+              <th scope="col">Actividad principal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-semibold">P.N.N. Tayrona</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-caribe">Caribe</span></td>
+              <td>Selva y playa caribeña</td>
+              <td>Mono aullador, tucán, coral coralino</td>
+              <td>Senderismo y buceo de superficie</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">P.N.N. Los Nevados</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-andina">Andina</span></td>
+              <td>Páramo y glaciar</td>
+              <td>Oso de anteojos, frailejón, danta</td>
+              <td>Senderismo de alta montaña</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">P.N.N. Amacayacu</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-amazonia">Amazonía</span></td>
+              <td>Selva amazónica</td>
+              <td>Delfín rosado, anaconda, jaguar</td>
+              <td>Ecoturismo y avistamiento de fauna</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">P.N.N. Serranía del Chiribiquete</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-llanos">Orinoquía</span></td>
+              <td>Tepuyes y selva</td>
+              <td>Jaguar, danta, lapa</td>
+              <td>Patrimonio arqueológico rupestre</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">P.N.N. Isla Gorgona</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-pacifico">Pacífico</span></td>
+              <td>Isla oceánica tropical</td>
+              <td>Ballena jorobada, tortuga verde, manta raya</td>
+              <td>Buceo y avistamiento de ballenas</td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">P.N.N. Corales del Rosario</td>
+              <td><span class="pg-tabla-badge pg-tabla-badge-caribe">Caribe</span></td>
+              <td>Arrecifes de coral</td>
+              <td>Corales, peces tropicales, tortuga carey</td>
+              <td>Buceo y snorkel</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section id="galeria" class="pg-seccion pg-seccion-gris">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <span class="pg-seccion-badge">Fotografía</span>
+        <h2 class="pg-seccion-titulo mt-2">Galería de Colombia</h2>
+        <p class="pg-seccion-subtexto col-md-6 mx-auto">
+          Imágenes que capturan la belleza de Colombia, desde sus ciudades hasta su naturaleza.
+        </p>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/cali.jpg" class="img-fluid" alt="Vista panorámica del oeste de Cali, Valle del Cauca" />
+            <figcaption>Cali — Valle del Cauca</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/bogota.jpg" class="img-fluid"
+              alt="Catedral Primada de Colombia en la Plaza de Bolívar, Bogotá" />
+            <figcaption>Bogotá — Catedral Primada</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/amazonia-leticia.jpg" class="img-fluid"
+              alt="Victoria regia en la Amazonía colombiana, Leticia" />
+            <figcaption>Leticia — Amazonas</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/tayrona.jpg" class="img-fluid" alt="Playa de Cabo San Juan en el Parque Tayrona" />
+            <figcaption>P.N.N. Tayrona</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/villa-de-leyva.jpg" class="img-fluid"
+              alt="Paisaje árido del semidesierto de Villa de Leyva, Boyacá" />
+            <figcaption>Villa de Leyva — Boyacá</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/cocora.jpg" class="img-fluid"
+              alt="Palmas de cera en el Valle del Cocora, Salento, Quindío" />
+            <figcaption>Valle del Cocora — Quindío</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/carnaval-barranquilla.jpg" class="img-fluid"
+              alt="Danzantes con trajes del Carnaval de Barranquilla" />
+            <figcaption>Carnaval — Barranquilla</figcaption>
+          </figure>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <figure class="pg-galeria-item">
+            <img src="imagenes/naturaleza-colombia.jpg" class="img-fluid"
+              alt="Cerros de Mavecure en el departamento de Guainía, Colombia" />
+            <figcaption>Cerros de Mavecure — Guainía</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="consejos" class="pg-seccion bg-white">
+    <div class="container">
+
+      <div class="row g-5">
+        <div class="col-12 col-lg-6">
+          <span class="pg-seccion-badge">Documental</span>
+          <h2 class="pg-seccion-titulo mt-2 mb-3">Colombia en imágenes</h2>
+          <p class="mb-4">
+            Antes de viajar, conoce Colombia a través de sus propias historias.
+            Este documental muestra la diversidad natural, cultural y humana del país.
+          </p>
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/g55HrxQNeec?si=67rUPNej6Koc1trL"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="pg-foto-pie mt-2">
+            <i class="bi bi-youtube me-1"></i>Documental sobre la biodiversidad y cultura de Colombia
+          </p>
+        </div>
+        <div class="col-12 col-lg-6">
+          <span class="pg-seccion-badge">Información práctica</span>
+          <h2 class="pg-seccion-titulo mt-2 mb-4">Consejos para el viajero</h2>
+
+          <div class="accordion pg-acordeon" id="acordeonConsejos">
+            <div class="accordion-item pg-acordeon-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button pg-acordeon-boton" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#consejoTransporte" aria-expanded="true" aria-controls="consejoTransporte">
+                  <i class="bi bi-bus-front me-2"></i>Transporte interno
+                </button>
+              </h2>
+              <div id="consejoTransporte" class="accordion-collapse collapse show" data-bs-parent="#acordeonConsejos">
+                <div class="accordion-body pg-acordeon-cuerpo">
+                  <ul>
+                    <li><strong>Vuelos domésticos:</strong> Colombia tiene una red aérea extensa. Empresas como Avianca,
+                      LATAM y Wingo conectan las principales ciudades. Se recomienda reservar con anticipación.</li>
+                    <li><strong>Buses intermunicipales:</strong> Los terminales de transporte terrestre son seguros y
+                      cubren casi todo el país. Las empresas Bolivariano y Berlinas del Fonce son referencias
+                      confiables.</li>
+                    <li><strong>Transporte urbano:</strong> Bogotá tiene TransMilenio (BRT), Medellín tiene metro y
+                      cable aéreo, y Cali cuenta con el MIO. Son opciones económicas y seguras para moverse dentro de
+                      las ciudades.</li>
+                    <li><strong>Aplicaciones de movilidad:</strong> Uber, InDriver y Cabify operan en las principales
+                      ciudades. En ciudades medianas, los taxis tradicionales son seguros si se piden desde apps.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item pg-acordeon-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button pg-acordeon-boton collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#consejoAlojamiento" aria-expanded="false" aria-controls="consejoAlojamiento">
+                  <i class="bi bi-house-door me-2"></i>Alojamiento
+                </button>
+              </h2>
+              <div id="consejoAlojamiento" class="accordion-collapse collapse" data-bs-parent="#acordeonConsejos">
+                <div class="accordion-body pg-acordeon-cuerpo">
+                  <ul>
+                    <li><strong>Tipos disponibles:</strong> Colombia ofrece desde hostales y posadas rurales hasta
+                      hoteles boutique y grandes cadenas internacionales. Las fincas cafetera son una opción muy
+                      recomendada en el Eje Cafetero.</li>
+                    <li><strong>Zonas recomendadas:</strong> En Bogotá, los barrios Chapinero, La Candelaria y Usaquén.
+                      En Medellín, El Poblado y Laureles. En Cartagena, el Centro Histórico o Bocagrande.</li>
+                    <li><strong>Reserva con anticipación:</strong> En temporadas altas (diciembre–enero, Semana Santa,
+                      julio) la disponibilidad se agota rápido, especialmente en destinos turísticos populares como
+                      Cartagena y San Andrés.</li>
+                    <li><strong>Identificación:</strong> En Colombia es obligatorio presentar documento de identidad al
+                      registrarse en cualquier alojamiento.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item pg-acordeon-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button pg-acordeon-boton collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#consejoSeguridad" aria-expanded="false" aria-controls="consejoSeguridad">
+                  <i class="bi bi-shield-check me-2"></i>Seguridad general
+                </button>
+              </h2>
+              <div id="consejoSeguridad" class="accordion-collapse collapse" data-bs-parent="#acordeonConsejos">
+                <div class="accordion-body pg-acordeon-cuerpo">
+                  <ul>
+                    <li><strong>Documentos:</strong> Lleva siempre una copia de tu pasaporte o cédula. Los extranjeros
+                      deben tener siempre el pasaporte original o una copia notariada.</li>
+                    <li><strong>Dinero:</strong> Evita mostrar grandes cantidades de efectivo. Usa tarjeta en
+                      establecimientos y retira en cajeros dentro de centros comerciales o bancos.</li>
+                    <li><strong>Teléfono:</strong> Configura el teléfono para que no muestre información sensible si lo
+                      bloquean. Guárdalo en bolsillos interiores o mochilas antipick.</li>
+                    <li><strong>Información actualizada:</strong> Consulta las alertas de viaje de tu país de origen y
+                      el portal de la Policía Nacional de Colombia antes de visitar zonas remotas.</li>
+                    <li><strong>Emergencias:</strong> El número de emergencias en Colombia es el <strong>123</strong>.
+                      La Policía Nacional atiende en el <strong>112</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item pg-acordeon-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button pg-acordeon-boton collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#consejoClima" aria-expanded="false" aria-controls="consejoClima">
+                  <i class="bi bi-thermometer-sun me-2"></i>Clima y salud
+                </button>
+              </h2>
+              <div id="consejoClima" class="accordion-collapse collapse" data-bs-parent="#acordeonConsejos">
+                <div class="accordion-body pg-acordeon-cuerpo">
+                  <ul>
+                    <li><strong>Sin estaciones:</strong> Colombia no tiene estaciones climáticas. El clima varía por
+                      altitud: las costas y llanos son cálidos (28–35 °C), las ciudades andinas son templadas (14–24 °C)
+                      y los páramos son fríos (bajo 10 °C).</li>
+                    <li><strong>Temporadas de lluvia:</strong> Hay dos épocas de lluvia (marzo–mayo y
+                      septiembre–noviembre) y dos de verano (diciembre–febrero y junio–agosto), aunque varía por región.
+                    </li>
+                    <li><strong>Vacunas:</strong> Para zonas de selva amazónica y Pacífico se recomienda la vacuna
+                      contra la fiebre amarilla. Consulta con un médico de viajes con anticipación.</li>
+                    <li><strong>Agua:</strong> En las principales ciudades el agua de grifo es potable. En zonas rurales
+                      o selva, consume agua embotellada o purificada.</li>
+                    <li><strong>Altitud:</strong> Bogotá está a 2.600 msnm. Si vienes de zonas al nivel del mar, tómate
+                      un día de adaptación antes de hacer actividad física intensa.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="comunidad" class="pg-seccion-formulario">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+        <!-- Columna izquierda: encabezado + íconos informativos -->
+        <div class="col-12 col-lg-4">
+          <span class="pg-seccion-badge">Comunidad</span>
+          <h2 class="pg-seccion-titulo mt-3 mb-3">Comparte tu experiencia</h2>
+          <p class="pg-seccion-subtexto mb-4">
+            ¿Has visitado Colombia? Tu relato ayuda a otros viajeros a descubrir este país.
+          </p>
+          <ul class="pg-lista-info">
+            <li><i class="bi bi-people-fill text-success"></i> Tu experiencia es leída por otros viajeros</li>
+            <li><i class="bi bi-map-fill" style="color:var(--pg-dorado)"></i> Menciona lugares concretos y recomendaciones</li>
+            <li><i class="bi bi-shield-check-fill text-primary"></i> No se publican datos personales</li>
+            <li><i class="bi bi-chat-quote-fill" style="color:var(--pg-rojo)"></i> Sé honesto: lo bueno y lo que mejorarías</li>
+          </ul>
+        </div>
+
+        <!-- Columna derecha: formulario -->
+        <div class="col-12 col-lg-8">
+          <form class="pg-formulario" novalidate>
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-sm-6">
+                <label for="nombreViajero" class="form-label pg-form-label">Tu nombre</label>
+                <input type="text" class="form-control pg-form-input" id="nombreViajero" placeholder="¿Cómo te llamas?" />
+              </div>
+              <div class="col-12 col-sm-6">
+                <label for="paisOrigen" class="form-label pg-form-label">País de origen</label>
+                <select class="form-select pg-form-input" id="paisOrigen">
+                  <option value="" disabled selected>Selecciona tu país</option>
+                  <option>México</option>
+                  <option>Argentina</option>
+                  <option>España</option>
+                  <option>Estados Unidos</option>
+                  <option>Brasil</option>
+                  <option>Perú</option>
+                  <option>Venezuela</option>
+                  <option>Ecuador</option>
+                  <option>Chile</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label pg-form-label">¿Qué tipo de turismo practicaste?</label>
+              <div class="pg-checkboxes">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="chkNatura" value="naturaleza" />
+                  <label class="form-check-label" for="chkNatura">Naturaleza y ecoturismo</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="chkCultura" value="cultura" />
+                  <label class="form-check-label" for="chkCultura">Cultura e historia</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="chkGastro" value="gastronomia" />
+                  <label class="form-check-label" for="chkGastro">Gastronomía</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="chkAventura" value="aventura" />
+                  <label class="form-check-label" for="chkAventura">Aventura y deportes extremos</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="chkPlayas" value="playas" />
+                  <label class="form-check-label" for="chkPlayas">Playas y descanso</label>
+                </div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="destinoFavorito" class="form-label pg-form-label">¿Cuál fue tu destino favorito?</label>
+              <input type="text" class="form-control pg-form-input" id="destinoFavorito"
+                placeholder="Ej: Cartagena, Medellín, Tayrona..." />
+            </div>
+            <div class="mb-4">
+              <label for="experiencia" class="form-label pg-form-label">Cuéntanos tu experiencia</label>
+              <textarea class="form-control pg-form-input" id="experiencia" rows="5"
+                placeholder="Comparte lo que más te gustó, consejos para otros viajeros, lugares que no te puedes perder..."></textarea>
+            </div>
+            <div class="d-flex justify-content-end">
+              <button type="submit" class="btn pg-btn-primario px-5">
+                <i class="bi bi-send me-2"></i>Compartir experiencia
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <footer class="pg-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h5 class="pg-footer-titulo">
+            <i class="bi bi-airplane-fill me-2"></i>Explora Colombia
+          </h5>
+          <p class="pg-footer-texto">
+            Proyecto educativo sobre turismo en Colombia desarrollado para el
+            Diplomado en Programación Web — Universidad Iberoamericana.
+          </p>
+          <p class="pg-footer-texto">
+            <small>Creado por <strong>Carlos Estudiante</strong> · DPW-2024-001</small>
+          </p>
+        </div>
+        <div class="col-12 col-md-4 text-md-center">
+          <h5 class="pg-footer-titulo">Síguenos</h5>
+          <div class="pg-footer-redes">
+            <a href="#" class="pg-footer-red" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="pg-footer-red" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="#" class="pg-footer-red" aria-label="X / Twitter">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="#" class="pg-footer-red" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+          <p class="pg-footer-texto mt-3">
+            <small>@ExploraColombiaOficial</small>
+          </p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h5 class="pg-footer-titulo">Información oficial</h5>
+          <ul class="pg-footer-links">
+            <li><i class="bi bi-chevron-right me-1"></i><a href="https://colombia.travel" target="_blank"
+                rel="noopener">ProColombia — Turismo</a></li>
+            <li><i class="bi bi-chevron-right me-1"></i><a href="https://www.parquesnacionales.gov.co" target="_blank"
+                rel="noopener">Parques Nacionales Naturales</a></li>
+            <li><i class="bi bi-chevron-right me-1"></i><a href="https://www.cancilleria.gov.co" target="_blank"
+                rel="noopener">Cancillería de Colombia</a></li>
+            <li><i class="bi bi-chevron-right me-1"></i><a href="https://icanh.gov.co" target="_blank"
+                rel="noopener">ICANH — Patrimonio cultural</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="pg-footer-hr" />
+      <p class="text-center pg-footer-copy">
+        © 2024 Explora Colombia · Proyecto académico — Diplomado en Programación Web ·
+        Imágenes: Wikimedia Commons (CC BY-SA)
+      </p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      const navbar = document.getElementById('navbarGuia');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 60) {
+          navbar.classList.add('pg-navbar-solida');
+        } else {
+          navbar.classList.remove('pg-navbar-solida');
+        }
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
